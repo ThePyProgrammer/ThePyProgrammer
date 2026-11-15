@@ -25,7 +25,7 @@ I'm currently fascinated by robot learning, perception and planning, and I'm lea
 
 ## Where you (probably) haven't seen me around
 
-Outside of coding, I spend my free time watching cricket, sitcoms and brainrot Bollywood movies, listening to depressing/soulful/fun/literally any good Hindi music and just generally being an introvert.
+Outside of coding, I spend my free time watching cricket, sitcoms and brainrot Bollywood movies, listening to depressing/soulful/fun/literally any good Hindi music and just generally being an introvert ([though this is under contention](https://github.com/AnishC10)).
 
 ## Cool stuff I've worked on (in my free time)
 
