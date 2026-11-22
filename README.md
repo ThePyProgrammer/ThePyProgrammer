@@ -22,6 +22,7 @@ I'm currently fascinated by robot learning, perception and planning, and I'm lea
 - I was an ExCo member of the tech-for-good charity, [Better.sg](https://better.sg) from 2023 to 2025. I also contributed to some of their projects, including building [RecycleGoWhere](https://recyclegowhere.sg/)'s first Django-based backend, [SayLah!](https://better.sg/stories/saylah-making-communication-accessible-in-singapore)'s initial Vue-based frontend, and trying my hand at [ToBeYou](https://tobeyou.sg/)'s data analytics work. I was also comically given the titles of _"Vue sensei"_, _"Firebase sensei"_ and _"GitHub sensei"_ by [Gin](https://github.com/gingy3).
 - I'm currently working on [Data Science @ GT](https://datasciencegt.org/)'s [NanoGPT Slowrun](https://github.com/ThePyProgrammer/slowrun) project, where we're trying to explore tokenizer modifications (amongst other things) for improved NanoGPT training.
 - I'm currently working on [AI @ Georgia Tech](https://www.aigatech.org/)'s WorldSim project, where we're training models to infer physical dynamics from videos and predict how scenes will evolve.
+- I'm currently working on [GT Extended Reality Club](https://www.gtxr.club/)'s Robot Arm team, tinkering with a UR7e Cobot Arm when convenient.
 
 ## Where you (probably) haven't seen me around
 
